@@ -79,7 +79,7 @@ PromptPrepML/
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/SaheelYadav/Auto-ML-Preprocessing>
 cd PromptPrepML
 
 # Create virtual environment
